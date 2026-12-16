@@ -1,4 +1,4 @@
-## Hi there!
+### Hi there!
 
 I’m a software engineer who enjoys bringing backend engineering, AI, and business processes together.
 
@@ -6,9 +6,9 @@ I enjoy building practical services such as asynchronous APIs, database-driven a
 
 I’m open to remote roles, contract work, and collaborative projects.
 
-## Tech Stack
+### Tech Stack
 
-### RAG & Knowledge Systems
+RAG & Knowledge Systems
 
 ![RAG](https://img.shields.io/badge/RAG-52647A?style=flat-square)
 ![FAISS](https://img.shields.io/badge/FAISS-52647A?style=flat-square)
@@ -17,7 +17,7 @@ I’m open to remote roles, contract work, and collaborative projects.
 ![Document Chunking](https://img.shields.io/badge/Document%20Chunking-52647A?style=flat-square)
 ![Context Management](https://img.shields.io/badge/Context%20Management-52647A?style=flat-square)
 
-### Backend Development
+Backend Development
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -28,7 +28,7 @@ I’m open to remote roles, contract work, and collaborative projects.
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-343434?style=flat-square&logo=express&logoColor=white)
 
-### Databases & Data Processing
+Databases & Data Processing
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
@@ -36,7 +36,7 @@ I’m open to remote roles, contract work, and collaborative projects.
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-### Automation & Integrations
+Automation & Integrations
 
 ![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-269BD8?style=flat-square&logo=telegram&logoColor=white)
 ![aiogram 3.x](https://img.shields.io/badge/aiogram%203.x-42677B?style=flat-square)
@@ -45,7 +45,7 @@ I’m open to remote roles, contract work, and collaborative projects.
 ![Binance API](https://img.shields.io/badge/Binance%20API-9A7800?style=flat-square&logo=binance&logoColor=white)
 ![External API Integrations](https://img.shields.io/badge/External%20API%20Integrations-42677B?style=flat-square)
 
-### AI & LLM Systems
+AI & LLM Systems
 
 ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-665582?style=flat-square)
 ![Responses API](https://img.shields.io/badge/Responses%20API-665582?style=flat-square)
@@ -56,7 +56,7 @@ I’m open to remote roles, contract work, and collaborative projects.
 ![MCP](https://img.shields.io/badge/MCP-665582?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-665582?style=flat-square)
 
-### Development & Reliability
+Development & Reliability
 
 ![Git](https://img.shields.io/badge/Git-D54B35?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-343434?style=flat-square&logo=github&logoColor=white)
