@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./Luminous Midnight Wave Arcs.png" width="100%" alt="Profile banner">
-</p>
-
 ## Hi there!
 
 I’m a software engineer who enjoys bringing backend engineering, AI, and business processes together.
